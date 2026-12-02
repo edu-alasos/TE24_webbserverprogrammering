@@ -16,7 +16,7 @@ app.get("/", function (req, res) {
 
 // Servern läser html-fil när man öppnar sökvägen 'readfile'.
 app.get("/readfile", function (req, res) {
-  fs.readFile("index.html", function (err, data) {
+  fs.readFile("C:\\Users\\08sosala\\Documents\\vscode\\python\\webbserverprogrammering\\TE24_webbserverprogrammering\\v48\\index.html", function (err, data) {
     data = data.toString();
     res.send(data);
   });
